@@ -50,11 +50,12 @@
         "id": 7,
         "first_name": "Spandan",
         "last_name": "Singh",
-        "email": "developer.spandan@gmail.com,
+        "email": "developer.spandan@gmail.com",
         "role": "student",
         "created_at": "2014-12-23 08:56:17",
         "updated_at": "2015-04-03 10:34:15"
     }
-}```
+}
+```
 
  
